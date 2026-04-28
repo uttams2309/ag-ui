@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
